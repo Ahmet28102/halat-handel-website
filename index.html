@@ -131,10 +131,10 @@
 <style>
 .two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px}
 table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:15px 8px;border-bottom:1px solid var(--line)}th{font-weight:500;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}td{font-variant-numeric:lining-nums}td:first-child{font:500 22px var(--serif)}
-details{border-bottom:1px solid var(--line);padding:20px 0}details:first-of-type{border-top:1px solid var(--line)}
-summary{font:500 23px/1.25 var(--serif);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:var(--sans);font-weight:400;color:var(--bronze)}details[open] summary::after{content:"–"}
-details p{margin:12px 0 0;color:var(--mute)}
+section details{border-bottom:1px solid var(--line);padding:20px 0}section details:first-of-type{border-top:1px solid var(--line)}
+section summary{font:500 23px/1.25 var(--serif);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}section summary::-webkit-details-marker{display:none}
+section summary::after{content:"+";font-family:var(--sans);font-weight:400;color:var(--bronze)}section details[open] summary::after{content:"–"}
+section details p{margin:12px 0 0;color:var(--mute)}
 @media(max-width:860px){.two{grid-template-columns:1fr;gap:20px}}
 </style>
 <section id="groessen"><div class="w two">
