@@ -32,6 +32,7 @@
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="HALATPETS Startseite"><img src="h-black.png" alt="" width="163" height="197"><span>HALATPETS</span></a>
 <nav aria-label="Hauptnavigation"><a href="#kollektion">Kollektion</a><a href="#konditionen">Konditionen</a><a href="#groessen">Größen</a><a href="#faq">Fragen</a></nav>
+<details class="mnav"><summary aria-label="Menü öffnen">Menü<i></i></summary><div><a href="#kollektion">Kollektion</a><a href="#accessoires">Accessoires & Sets</a><a href="#konditionen">Konditionen</a><a href="#groessen">Größentabelle</a><a href="#faq">Fragen</a><a class="btn" href="#anfrage">Katalog anfragen</a></div></details>
 <a class="btn" href="#anfrage">Katalog anfragen</a>
 </div></header>
 
@@ -186,7 +187,7 @@ form button{font:500 14px var(--sans);letter-spacing:.14em;text-transform:upperc
 <label>Art des Geschäfts<select id="a"><option>Hundesalon</option><option>Zoofachgeschäft</option><option>Boutique</option><option>BARF-Shop</option><option>Hundeschule</option><option>Sonstiges</option></select></label>
 <label>Ort<input id="o" autocomplete="address-level2"></label>
 <label>Interesse<textarea id="i" rows="3" placeholder="z. B. Geschirre in S und M, Sets"></textarea></label>
-<label class="chk"><input type="checkbox" id="c" required> Ich bin einverstanden, dass HALATPETS mich zu meiner Anfrage per WhatsApp kontaktiert. Hinweise in der <a href="datenschutz.html">Datenschutzerklärung</a>.</label>
+<label class="chk"><input type="checkbox" id="c" required><span>Ich bin einverstanden, dass HALATPETS mich zu meiner Anfrage per WhatsApp kontaktiert. Hinweise in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
 <button type="submit">Anfrage per WhatsApp senden</button>
 <div id="out" role="status"></div>
 </form>
@@ -201,6 +202,7 @@ form button{font:500 14px var(--sans);letter-spacing:.14em;text-transform:upperc
 
 <script>
 {
+document.querySelectorAll('.mnav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
 const farben=[['schwarz','Schwarz'],['rot','Rot'],['pink','Pink'],['orange','Orange'],['lila','Lila'],['blau','Blau'],['blumen','Blumen hell'],['set3','Kombination']];
 document.getElementById('farben').innerHTML=farben.map(([f,n])=>`<figure><img src="${f}.jpg" alt="Hundebrustgeschirr ${n}" loading="lazy" width="570" height="570"><figcaption>${n}</figcaption></figure>`).join('');
 const gr=[['XS','25 – 30 cm','25 – 50 cm'],['S','30 – 46 cm','36 – 61 cm'],['M','35 – 51 cm','41 – 71 cm'],['L','40 – 61 cm','55 – 84 cm'],['XL','56 – 84 cm','71 – 100 cm']];
