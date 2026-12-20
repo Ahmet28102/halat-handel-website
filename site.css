@@ -33,7 +33,7 @@ section{padding:96px 0}
 .top nav a{font-size:14px;letter-spacing:.08em;text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--ink)}
 .top .btn{min-height:44px;padding:0 20px;font-size:12.5px}
 @media(max-width:900px){.top nav{display:none}.top .btn{margin-left:auto}}
-@media(max-width:560px){.top .btn{display:none}.top .w{min-height:64px}.brand img{height:30px}}
+@media(max-width:560px){.top>.w>.btn{display:none}.top .w{min-height:64px}.brand img{height:30px}}
 /* footer */
 .foot{background:var(--ink);color:#bdb8b1;padding:56px 0 40px;font-size:14.5px}
 .foot .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
@@ -57,8 +57,9 @@ section{padding:96px 0}
 .mnav summary::-webkit-details-marker{display:none}
 .mnav summary i{display:grid;gap:5px;width:22px}.mnav summary i::before,.mnav summary i::after{content:"";height:1.5px;background:var(--ink);display:block}
 .mnav[open] summary i::before{transform:translateY(3.25px) rotate(45deg)}.mnav[open] summary i::after{transform:translateY(-3.25px) rotate(-45deg)}
+.mnav:not([open]) div{display:none}
 .mnav div{position:fixed;left:0;right:0;top:64px;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 22px 24px;box-shadow:0 24px 40px rgba(0,0,0,.08)}
 .mnav div a{display:block;padding:16px 0;border-bottom:1px solid var(--line);font:500 24px/1.2 var(--serif);text-decoration:none}
-.mnav div a.btn{margin-top:20px;border:1px solid var(--ink);font:500 14px/1 var(--sans);padding:0 20px;display:flex;color:#fff}
+.mnav div a.btn{margin-top:20px;border:1px solid var(--ink);font:500 14px/1 var(--sans);padding:0 20px;display:flex;min-height:52px;color:#fff;background:var(--ink)}
 @media(max-width:900px){.mnav{display:block}.top nav{display:none}.top>.w>.btn{display:none}}
 .chk span{flex:1}
